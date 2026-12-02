@@ -164,6 +164,9 @@ Add-ons that extend AI coding agents with new capabilities, knowledge, or rules.
 - [Playwright MCP](https://github.com/microsoft/playwright-mcp) - Microsoft's MCP server for browser automation and end-to-end testing.
   - **Strengths:** accessibility tree (no vision models); fast and lightweight; avoids screenshot ambiguity.
   - **Caveats:** not a security boundary; headless Chromium only; profile conflicts under concurrency.
+- [Sandscale](https://mcp.sandscale.dev/mcp) - Hosted MCP for coding-agent environments, with up to 30 per developer and up to 16 cores and 32 GB each (proprietary).
+  - **Strengths:** works with Claude Code, Codex, and Cursor; start microservices or a development database from templates; environments run in parallel.
+  - **Caveats:** hosted service that needs a Sandscale account; not a local stdio server; paid plans after the free tier.
 - [Serena](https://github.com/oraios/serena) - MCP toolkit giving agents IDE-like semantic retrieval and editing via Language Server Protocol.
   - **Strengths:** LSP-powered semantic ops (rename/references/navigation); multi-language; widely adopted (24k+ stars); free OSS.
   - **Caveats:** requires per-language LSP servers installed; setup complexity varies by language.
