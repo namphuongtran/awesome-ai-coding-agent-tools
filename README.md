@@ -149,6 +149,9 @@ Add-ons that extend AI coding agents with new capabilities, knowledge, or rules.
 - [Figma MCP](https://github.com/GLips/Figma-Context-MCP) - MCP server giving agents semantic access to Figma designs for design-to-code.
   - **Strengths:** agent access to Figma data; single-shot implementation; optimized for Cursor.
   - **Caveats:** requires Figma API token; configuration overhead; Cursor-focused; context filtering trade-off.
+- [Kling AI MCP](https://github.com/klingai-tech/claude-plugin) - Official Kling AI remote OAuth 2.1 MCP connector and Agent Skills for generating videos, images, multi-shot storyboards, and motion-controlled clips.
+  - **Strengths:** first-party Streamable HTTP MCP (`https://kling.ai/mcp/plugin`, OAuth 2.1 DCR); 12 free discovery/status tools + 7 async media generation tools; MIT skills for Claude Code, Cursor, Codex, and Gemini CLI.
+  - **Caveats:** video/image generation tools consume Kling AI account credits; async renders require polling `query_tasks`.
 - [GitHub MCP Server](https://github.com/github/github-mcp-server) - GitHub's official MCP server giving agents access to repos, issues, pull requests, and Actions via the GitHub API.
   - **Strengths:** first-party from GitHub; covers repos, issues, PRs, Actions, and code search; widely adopted (30k+ stars).
   - **Caveats:** requires GitHub personal access token with appropriate scopes; rate-limited by token tier.
