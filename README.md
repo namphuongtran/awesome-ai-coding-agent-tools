@@ -143,6 +143,9 @@ Add-ons that extend AI coding agents with new capabilities, knowledge, or rules.
 - [Excalidraw MCP](https://github.com/excalidraw/excalidraw-mcp) - Official Excalidraw MCP server for streaming hand-drawn diagram creation from agents.
   - **Strengths:** official Excalidraw team implementation; mobile-optimized streaming UI; works with Claude/ChatGPT/VS Code/Goose.
   - **Caveats:** requires MCP-compatible client; local setup needs Node.js familiarity.
+- [IMBA Wallet Agent MCP](https://github.com/IMBAwallet/agent-mcp) - MIT-licensed Streamable HTTP and stdio MCP servers giving AI coding agents prepaid virtual Visa/Mastercard cards, 150+ country travel eSIMs, and 20,000+ digital gift cards.
+  - **Strengths:** keyless read-only docs MCP (`https://imbawallet.com/mcp/docs`); Ed25519-signed spend-only server with zero crypto-withdrawal endpoints; OpenAPI 3.0.3 spec.
+  - **Caveats:** spend operations require a funded prepaid operator balance and Ed25519 key.
 - [FastMCP](https://github.com/PrefectHQ/fastmcp) - Pythonic framework for building MCP servers and clients using decorators and type hints.
   - **Strengths:** decorator-based, type-hinted Python API; builds both servers and clients; broad community adoption (25k+ stars).
   - **Caveats:** Python-only; pre-1.0 breaking changes still possible.
