@@ -426,6 +426,9 @@ What agents need to be useful in production.
 - [Vercel Sandbox](https://vercel.com/docs/vercel-sandbox) - Lightweight sandbox execution integrated with Vercel infrastructure (proprietary).
   - **Strengths:** millisecond startup; Node24 / Python 3.13 runtimes; snapshotting; persistent beta support.
   - **Caveats:** Amazon Linux 2023 only; documentation thin; Firecracker VM constraints.
+- [virtx](https://github.com/brekkylab/virtx) - Open-source microVM sandbox for AI agents, where each sandbox is a Linux VM with its own kernel.
+  - **Strengths:** runs on Linux, Apple silicon Macs and Windows 11 with no Docker or daemon; outbound network can be switched off; Python, Node.js and Rust clients; GPU access through Vulkan.
+  - **Caveats:** Linux hosts need KVM; the hosted VirtX cloud is in early access.
 
 ### Workflow & Pipeline Orchestration
 
