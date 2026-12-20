@@ -164,6 +164,7 @@ Add-ons that extend AI coding agents with new capabilities, knowledge, or rules.
 - [Playwright MCP](https://github.com/microsoft/playwright-mcp) - Microsoft's MCP server for browser automation and end-to-end testing.
   - **Strengths:** accessibility tree (no vision models); fast and lightweight; avoids screenshot ambiguity.
   - **Caveats:** not a security boundary; headless Chromium only; profile conflicts under concurrency.
+- [ReMynd](https://remyndai.com) - macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 - [Serena](https://github.com/oraios/serena) - MCP toolkit giving agents IDE-like semantic retrieval and editing via Language Server Protocol.
   - **Strengths:** LSP-powered semantic ops (rename/references/navigation); multi-language; widely adopted (24k+ stars); free OSS.
   - **Caveats:** requires per-language LSP servers installed; setup complexity varies by language.
