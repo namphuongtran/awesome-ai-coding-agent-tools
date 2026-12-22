@@ -173,6 +173,7 @@ Add-ons that extend AI coding agents with new capabilities, knowledge, or rules.
 - [Supabase MCP](https://github.com/supabase-community/supabase-mcp) - Connect Supabase databases to Claude Code, Cursor, and other LLMs.
   - **Strengths:** standardizes LLM↔Supabase interaction; comprehensive tooling; configurable security.
   - **Caveats:** pre-1.0 (breaking changes likely); limited self-hosted features; prompt injection possible.
+- [traxy](https://github.com/traxy-ai/traxy-plugin) - AI GTM engine for B2B teams. Hosted OAuth ICP prospecting MCP (`https://api.traxy.ai/api/v1/mcp`) and 7 SKILL.md skills for Claude, ChatGPT, and Cursor to find B2B leads and run LinkedIn and email outbound.
 
 ### Curated Awesome Lists
 
