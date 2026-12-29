@@ -9,7 +9,7 @@
 [![Lint](https://github.com/namphuongtran/awesome-ai-coding-agent-tools/actions/workflows/lint.yml/badge.svg)](https://github.com/namphuongtran/awesome-ai-coding-agent-tools/actions/workflows/lint.yml)
 [![Links](https://github.com/namphuongtran/awesome-ai-coding-agent-tools/actions/workflows/links.yml/badge.svg)](https://github.com/namphuongtran/awesome-ai-coding-agent-tools/actions/workflows/links.yml)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](../../pulls)
-![Tools](https://img.shields.io/badge/tools-133-blue.svg)
+![Tools](https://img.shields.io/badge/tools-134-blue.svg)
 ![Categories](https://img.shields.io/badge/categories-27-purple.svg)
 ![Made with](https://img.shields.io/badge/made%20with-%E2%9D%A4-red.svg)
 
@@ -414,6 +414,9 @@ What agents need to be useful in production.
 - [E2B](https://github.com/e2b-dev/E2B) - Open-source cloud sandboxes via Firecracker for secure AI code execution.
   - **Strengths:** JS/TS and Python SDKs; minimal code to spin sandboxes; Code Interpreter capability.
   - **Caveats:** primarily cloud-dependent; documentation gaps; self-hosting requires infra expertise.
+- [LibreSBX](https://github.com/lirazsiri/libresbx) - Runs Codex, Claude Code or OpenCode in a local Linux microVM.
+  - **Strengths:** review agent commits as remote branches and reuse the VM across sessions.
+  - **Caveats:** the Git project copy includes ignored files, so keep secrets outside the project.
 - [Modal](https://modal.com) - gVisor-based sandboxes with sub-second starts and deny-by-default networking (proprietary).
   - **Strengths:** sub-second cold starts; ~100x faster than Docker for AI; GPU elasticity; code-first Python.
   - **Caveats:** specialized for AI/ML; Python-centric; free tier capped at $30/month.
